@@ -1,0 +1,1 @@
+{"users":[{"id":"demo-user","name":"Amina Khalid","email":"demo@lumina.study","role":"student"}],"enrollments":[{"userId":"demo-user","course":"brand-storytelling","progress":42,"completedLessons":2}],"quizAttempts":[],"assignmentSubmissions":[],"certificates":[{"id":"LUM-26-08412","userId":"demo-user","course":"ui-design","issuedAt":"2026-08-18"}],"contacts":[]}

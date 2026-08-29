@@ -1,0 +1,20 @@
+services:
+  app:
+    build: .
+    ports: ["3000:3000"]
+    env_file: .env.local
+    depends_on:
+      mongo:
+        condition: service_healthy
+    restart: unless-stopped
+  mongo:
+    image: mongo:8
+    volumes: ["lumina_mongo:/data/db"]
+    healthcheck:
+      test: ["CMD","mongosh","--quiet","--eval","db.runCommand({ping:1}).ok"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  lumina_mongo:

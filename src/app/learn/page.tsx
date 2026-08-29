@@ -1,0 +1,1 @@
+import { Suspense } from "react";import LearningPlayer from "@/components/LearningPlayer";export default function Learn(){return <Suspense fallback={<div className="player-shell" style={{minHeight:"100vh"}}/>}><LearningPlayer/></Suspense>}

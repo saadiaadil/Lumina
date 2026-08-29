@@ -1,0 +1,1 @@
+import {NextResponse} from "next/server";import {getCurrentUser} from "@/lib/auth";export async function GET(){try{const user=await getCurrentUser();return user?NextResponse.json({user}):NextResponse.json({error:"Unauthorized"},{status:401})}catch{return NextResponse.json({error:"Service unavailable"},{status:503})}}
